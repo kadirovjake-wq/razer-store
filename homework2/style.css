@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Rajdhani', sans-serif; /* Geymerlar uchun mos shrift */
+}
+
+body {
+    background-color: #111111; /* To'q qora Razer foni */
+    color: #ffffff;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #000000;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid #44d62c;
+    transition: 0.3s;
+}
+
+.logo h2 {
+    color: #44d62c; /* Razer yashil rangi */
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #999;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #44d62c;
+}
+
+/* Hero Section */
+.hero {
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(to bottom, #000000, #111111);
+    margin-top: 60px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    color: #44d62c;
+    margin-bottom: 10px;
+    letter-spacing: 3px;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #cccccc;
+}
+
+/* Mahsulotlar bo'limi */
+.category-section {
+    padding: 60px 50px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 40px;
+    color: #ffffff;
+    border-bottom: 2px solid #44d62c;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Kartochkalar (Cards) */
+.card {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 8px;
+    width: 250px;
+    overflow: hidden;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.card:hover {
+    border-color: #44d62c;
+    box-shadow: 0 0 15px rgba(68, 214, 44, 0.4); /* Yashil nur effekti */
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    border-bottom: 1px solid #333;
+}
+
+.info {
+    padding: 20px;
+    text-align: center;
+}
+
+.info h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #eee;
+}
+
+.info p {
+    color: #44d62c;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+button {
+    background-color: #44d62c;
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #35a822;
+}
+
+/* Footer */
+footer {
+    background-color: #000000;
+    padding: 40px 20px;
+    text-align: center;
+    border-top: 2px solid #44d62c;
+}
+
+.footer-logo {
+    color: #44d62c;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #777;
+    margin-bottom: 5px;
+}
